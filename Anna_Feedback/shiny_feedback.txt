@@ -1,0 +1,38 @@
+Total: 6.0 / 7
+
+AI DISCLOSURE
+I used an AI tool (Claude) to help turn my spoken and typed notes into more detailed written feedback. I did not upload your project, your code, or any part of your app into an LLM. The AI only expanded and clarified my own comments so I could return faster and more detailed feedback. The marks and the judgments behind them are mine.
+
+
+RUBRIC BREAKDOWN
+
+Deployment & Accessibility (1 / 1)
+
+Interactive Plots (1.9 / 2.5)
+- At least two plots update with user input, at least one changes what is plotted: 0.75 / 1
+- User can change plot colours: 0.4 / 0.75
+Comment: The Explore plot does not match the model you describe, and the colour palette only works on some plots. See comments 1 and 2.
+
+Filtering & Display Controls (1.5 / 1.5)
+
+Interpretation of Results (0.7 / 1)
+- Interpretations accompany the key outputs and are understandable: 0.3 / 0.6
+Comment: The conclusions rely on differences alone with no p-values, and the limitations are thin. See comments 3 and 4.
+
+Organization & Usability (0.9 / 1)
+- Plots properly labelled and the app is polished: 0.4 / 0.5
+
+
+DETAILED COMMENTS
+
+1. Explore tab: MLR vs the plot
+You say you are using MLR to answer "How are one-way commute cost, distance, and time associated with public-transit preference scores?" but the plot in the Explore tab looks like a simple linear regression. I know it is hard to plot multidimensional things, but it would be nice to let the user switch the x-axis variable so they can properly view each predictor against the preference score.
+
+2. Colour palettes
+The colour palette does not seem to apply to graphs other than the barplots. For the other plots, like the boxplot, "pastel", "bright" and "blue tones" all come out as different shades of blue. As written, the user cannot meaningfully change colours on those plots.
+
+3. P-values
+I feel like you should include p-values in your website. Looking at sheer differences is not enough to make valid conclusions.
+
+4. Conclusions, "keep in mind" section
+You could have addressed more limitations than the fact that you had a sample of students (big shocker). Think about how respondents were recruited, whether commute cost, distance and time were self-reported, how large the sample is, and who may have chosen not to respond. Limitations that are specific to your data are the ones worth stating.
